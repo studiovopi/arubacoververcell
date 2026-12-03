@@ -5,7 +5,7 @@ export const config = {
 
 // ---- config: edit these (or set them in Vercel Environment Variables) ----
 const ORIGIN = process.env.ORIGIN || 'https://educainteramericano.com';
-const PREFIX = process.env.PREFIX || '/xxxx';
+const PREFIX = process.env.PREFIX || '/test';
 const BLOCK_REDIRECT = process.env.BLOCK_REDIRECT || 'https://www.ufc.com/';
 const MY_IP = process.env.MY_IP || '';
 const SECRET = process.env.SECRET || 'k9x2mQ7vLp4Rt8Zb';
